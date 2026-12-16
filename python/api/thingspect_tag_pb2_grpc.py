@@ -5,7 +5,7 @@ import grpc
 from api import thingspect_tag_pb2 as api_dot_thingspect__tag__pb2
 
 
-class TagServiceStub(object):
+class TagServiceStub:
     """TagService contains functions to query tags.
     """
 
@@ -22,7 +22,7 @@ class TagServiceStub(object):
                 _registered_method=True)
 
 
-class TagServiceServicer(object):
+class TagServiceServicer:
     """TagService contains functions to query tags.
     """
 
@@ -49,7 +49,7 @@ def add_TagServiceServicer_to_server(servicer, server):
 
 
  # This class is part of an EXPERIMENTAL API.
-class TagService(object):
+class TagService:
     """TagService contains functions to query tags.
     """
 

@@ -6,7 +6,7 @@ from api import thingspect_rule_alarm_pb2 as api_dot_thingspect__rule__alarm__pb
 from google.protobuf import empty_pb2 as google_dot_protobuf_dot_empty__pb2
 
 
-class RuleAlarmServiceStub(object):
+class RuleAlarmServiceStub:
     """RuleAlarmService contains functions to query and modify rules and alarms.
     """
 
@@ -78,7 +78,7 @@ class RuleAlarmServiceStub(object):
                 _registered_method=True)
 
 
-class RuleAlarmServiceServicer(object):
+class RuleAlarmServiceServicer:
     """RuleAlarmService contains functions to query and modify rules and alarms.
     """
 
@@ -237,7 +237,7 @@ def add_RuleAlarmServiceServicer_to_server(servicer, server):
 
 
  # This class is part of an EXPERIMENTAL API.
-class RuleAlarmService(object):
+class RuleAlarmService:
     """RuleAlarmService contains functions to query and modify rules and alarms.
     """
 
