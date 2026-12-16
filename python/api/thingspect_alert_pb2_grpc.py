@@ -5,7 +5,7 @@ import grpc
 from api import thingspect_alert_pb2 as api_dot_thingspect__alert__pb2
 
 
-class AlertServiceStub(object):
+class AlertServiceStub:
     """AlertService contains functions to query alerts.
     """
 
@@ -22,7 +22,7 @@ class AlertServiceStub(object):
                 _registered_method=True)
 
 
-class AlertServiceServicer(object):
+class AlertServiceServicer:
     """AlertService contains functions to query alerts.
     """
 
@@ -49,7 +49,7 @@ def add_AlertServiceServicer_to_server(servicer, server):
 
 
  # This class is part of an EXPERIMENTAL API.
-class AlertService(object):
+class AlertService:
     """AlertService contains functions to query alerts.
     """
 

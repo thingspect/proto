@@ -6,7 +6,7 @@ from api import thingspect_device_pb2 as api_dot_thingspect__device__pb2
 from google.protobuf import empty_pb2 as google_dot_protobuf_dot_empty__pb2
 
 
-class DeviceServiceStub(object):
+class DeviceServiceStub:
     """DeviceService contains functions to query and modify devices.
     """
 
@@ -53,7 +53,7 @@ class DeviceServiceStub(object):
                 _registered_method=True)
 
 
-class DeviceServiceServicer(object):
+class DeviceServiceServicer:
     """DeviceService contains functions to query and modify devices.
     """
 
@@ -152,7 +152,7 @@ def add_DeviceServiceServicer_to_server(servicer, server):
 
 
  # This class is part of an EXPERIMENTAL API.
-class DeviceService(object):
+class DeviceService:
     """DeviceService contains functions to query and modify devices.
     """
 

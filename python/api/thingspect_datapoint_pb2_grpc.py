@@ -6,7 +6,7 @@ from api import thingspect_datapoint_pb2 as api_dot_thingspect__datapoint__pb2
 from google.protobuf import empty_pb2 as google_dot_protobuf_dot_empty__pb2
 
 
-class DataPointServiceStub(object):
+class DataPointServiceStub:
     """DataPointService contains functions to create and query data points.
     """
 
@@ -33,7 +33,7 @@ class DataPointServiceStub(object):
                 _registered_method=True)
 
 
-class DataPointServiceServicer(object):
+class DataPointServiceServicer:
     """DataPointService contains functions to create and query data points.
     """
 
@@ -84,7 +84,7 @@ def add_DataPointServiceServicer_to_server(servicer, server):
 
 
  # This class is part of an EXPERIMENTAL API.
-class DataPointService(object):
+class DataPointService:
     """DataPointService contains functions to create and query data points.
     """
 
