@@ -44,7 +44,7 @@ type DataPoint struct {
 	ValOneof isDataPoint_ValOneof `protobuf_oneof:"val_oneof"`
 	// Timestamp. If not present during MQTT ingest or API publish, the current time will be used.
 	Ts *timestamppb.Timestamp `protobuf:"bytes,7,opt,name=ts,proto3" json:"ts,omitempty"`
-	// Authentication token (UUID). Only used during MQTT ingest. Will be ignored if provided as part of the Payload message.
+	// Authentication token (UUID). Only used during MQTT ingest. Will be ignored if provided as part of the parent Payload message.
 	Token string `protobuf:"bytes,8,opt,name=token,proto3" json:"token,omitempty"`
 	// Trace ID (UUID). Assigned by the platform, will be ignored if provided during MQTT ingest or API publish.
 	TraceId       string `protobuf:"bytes,9,opt,name=trace_id,json=traceId,proto3" json:"trace_id,omitempty"`
@@ -349,7 +349,7 @@ type DataPoint_builder struct {
 	// -- end of ValOneof
 	// Timestamp. If not present during MQTT ingest or API publish, the current time will be used.
 	Ts *timestamppb.Timestamp
-	// Authentication token (UUID). Only used during MQTT ingest. Will be ignored if provided as part of the Payload message.
+	// Authentication token (UUID). Only used during MQTT ingest. Will be ignored if provided as part of the parent Payload message.
 	Token string
 	// Trace ID (UUID). Assigned by the platform, will be ignored if provided during MQTT ingest or API publish.
 	TraceId string

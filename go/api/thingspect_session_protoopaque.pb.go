@@ -307,7 +307,7 @@ func (x *Key) ClearCreatedAt() {
 type Key_builder struct {
 	_ [0]func() // Prevents comparability and use of unkeyed literals for the builder.
 
-	// Key ID (UUID).
+	// Key ID (key_...).
 	Id string
 	// Organization ID (UUID).
 	OrgId string
@@ -533,7 +533,7 @@ func (x *DeleteKeyRequest) SetId(v string) {
 type DeleteKeyRequest_builder struct {
 	_ [0]func() // Prevents comparability and use of unkeyed literals for the builder.
 
-	// Key ID (UUID) to delete.
+	// Key ID (key_...) to delete.
 	Id string
 }
 
@@ -735,9 +735,10 @@ const file_api_thingspect_session_proto_rawDesc = "" +
 	"\xe2A\x01\x02\xbaH\x03\xc8\x01\x01R\x03key\"P\n" +
 	"\x11CreateKeyResponse\x12%\n" +
 	"\x03key\x18\x01 \x01(\v2\x13.thingspect.api.KeyR\x03key\x12\x14\n" +
-	"\x05token\x18\x02 \x01(\tR\x05token\"0\n" +
-	"\x10DeleteKeyRequest\x12\x1c\n" +
-	"\x02id\x18\x01 \x01(\tB\f\xe2A\x01\x02\xbaH\x05r\x03\xb0\x01\x01R\x02id\"W\n" +
+	"\x05token\x18\x02 \x01(\tR\x05token\"7\n" +
+	"\x10DeleteKeyRequest\x12#\n" +
+	"\x02id\x18\x01 \x01(\tB\x13\xe2A\x01\x02\xbaH\fr\n" +
+	"\x10\x14\x18\x1e:\x04key_R\x02id\"W\n" +
 	"\x0fListKeysRequest\x12%\n" +
 	"\tpage_size\x18\x01 \x01(\x05B\b\xbaH\x05\x1a\x03\x18\xfa\x01R\bpageSize\x12\x1d\n" +
 	"\n" +

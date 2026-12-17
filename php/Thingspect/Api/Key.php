@@ -17,7 +17,7 @@ use Google\Protobuf\RepeatedField;
 class Key extends \Google\Protobuf\Internal\Message
 {
     /**
-     * Key ID (UUID).
+     * Key ID (key_...).
      *
      * Generated from protobuf field <code>string id = 1 [(.google.api.field_behavior) = OUTPUT_ONLY];</code>
      */
@@ -54,7 +54,7 @@ class Key extends \Google\Protobuf\Internal\Message
      *     Optional. Data for populating the Message object.
      *
      *     @type string $id
-     *           Key ID (UUID).
+     *           Key ID (key_...).
      *     @type string $org_id
      *           Organization ID (UUID).
      *     @type string $name
@@ -71,7 +71,7 @@ class Key extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Key ID (UUID).
+     * Key ID (key_...).
      *
      * Generated from protobuf field <code>string id = 1 [(.google.api.field_behavior) = OUTPUT_ONLY];</code>
      * @return string
@@ -82,7 +82,7 @@ class Key extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Key ID (UUID).
+     * Key ID (key_...).
      *
      * Generated from protobuf field <code>string id = 1 [(.google.api.field_behavior) = OUTPUT_ONLY];</code>
      * @param string $var

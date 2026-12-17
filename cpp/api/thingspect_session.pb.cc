@@ -374,27 +374,28 @@ const char descriptor_table_protodef_api_2fthingspect_5fsession_2eproto[] ABSL_A
     "\n\020CreateKeyRequest\022,\n\003key\030\001 \001(\0132\023.things"
     "pect.api.KeyB\n\342A\001\002\272H\003\310\001\001\"D\n\021CreateKeyRes"
     "ponse\022 \n\003key\030\001 \001(\0132\023.thingspect.api.Key\022"
-    "\r\n\005token\030\002 \001(\t\",\n\020DeleteKeyRequest\022\030\n\002id"
-    "\030\001 \001(\tB\014\342A\001\002\272H\005r\003\260\001\001\"B\n\017ListKeysRequest\022"
-    "\033\n\tpage_size\030\001 \001(\005B\010\272H\005\032\003\030\372\001\022\022\n\npage_tok"
-    "en\030\002 \001(\t\"b\n\020ListKeysResponse\022!\n\004keys\030\001 \003"
-    "(\0132\023.thingspect.api.Key\022\027\n\017next_page_tok"
-    "en\030\002 \001(\t\022\022\n\ntotal_size\030\003 \001(\0052\260\004\n\016Session"
-    "Service\022h\n\005Login\022\034.thingspect.api.LoginR"
-    "equest\032\035.thingspect.api.LoginResponse\"\"\222"
-    "A\002b\000\202\323\344\223\002\027\"\022/v1/sessions/login:\001*\022\273\001\n\tCr"
-    "eateKey\022 .thingspect.api.CreateKeyReques"
-    "t\032!.thingspect.api.CreateKeyResponse\"i\222A"
-    "HJF\n\003201\022\?\n\026A successful response.\022%\n#\032!"
-    ".thingspect.api.CreateKeyResponse\202\323\344\223\002\030\""
-    "\021/v1/sessions/keys:\003key\022\213\001\n\tDeleteKey\022 ."
-    "thingspect.api.DeleteKeyRequest\032\026.google"
-    ".protobuf.Empty\"D\222A#J!\n\003204\022\032\n\026A success"
-    "ful response.\022\000\202\323\344\223\002\030*\026/v1/sessions/keys"
-    "/{id}\022h\n\010ListKeys\022\037.thingspect.api.ListK"
-    "eysRequest\032 .thingspect.api.ListKeysResp"
-    "onse\"\031\202\323\344\223\002\023\022\021/v1/sessions/keysB$Z\"githu"
-    "b.com/thingspect/proto/go/apib\006proto3"
+    "\r\n\005token\030\002 \001(\t\"3\n\020DeleteKeyRequest\022\037\n\002id"
+    "\030\001 \001(\tB\023\342A\001\002\272H\014r\n\020\024\030\036:\004key_\"B\n\017ListKeysR"
+    "equest\022\033\n\tpage_size\030\001 \001(\005B\010\272H\005\032\003\030\372\001\022\022\n\np"
+    "age_token\030\002 \001(\t\"b\n\020ListKeysResponse\022!\n\004k"
+    "eys\030\001 \003(\0132\023.thingspect.api.Key\022\027\n\017next_p"
+    "age_token\030\002 \001(\t\022\022\n\ntotal_size\030\003 \001(\0052\260\004\n\016"
+    "SessionService\022h\n\005Login\022\034.thingspect.api"
+    ".LoginRequest\032\035.thingspect.api.LoginResp"
+    "onse\"\"\222A\002b\000\202\323\344\223\002\027\"\022/v1/sessions/login:\001*"
+    "\022\273\001\n\tCreateKey\022 .thingspect.api.CreateKe"
+    "yRequest\032!.thingspect.api.CreateKeyRespo"
+    "nse\"i\222AHJF\n\003201\022\?\n\026A successful response"
+    ".\022%\n#\032!.thingspect.api.CreateKeyResponse"
+    "\202\323\344\223\002\030\"\021/v1/sessions/keys:\003key\022\213\001\n\tDelet"
+    "eKey\022 .thingspect.api.DeleteKeyRequest\032\026"
+    ".google.protobuf.Empty\"D\222A#J!\n\003204\022\032\n\026A "
+    "successful response.\022\000\202\323\344\223\002\030*\026/v1/sessio"
+    "ns/keys/{id}\022h\n\010ListKeys\022\037.thingspect.ap"
+    "i.ListKeysRequest\032 .thingspect.api.ListK"
+    "eysResponse\"\031\202\323\344\223\002\023\022\021/v1/sessions/keysB$"
+    "Z\"github.com/thingspect/proto/go/apib\006pr"
+    "oto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_api_2fthingspect_5fsession_2eproto_deps[7] = {
@@ -410,7 +411,7 @@ static ::absl::once_flag descriptor_table_api_2fthingspect_5fsession_2eproto_onc
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_api_2fthingspect_5fsession_2eproto = {
     false,
     false,
-    1597,
+    1604,
     descriptor_table_protodef_api_2fthingspect_5fsession_2eproto,
     "api/thingspect_session.proto",
     &descriptor_table_api_2fthingspect_5fsession_2eproto_once,

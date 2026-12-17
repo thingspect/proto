@@ -35,7 +35,7 @@ class DataPoint extends \Google\Protobuf\Internal\Message
      */
     protected $ts = null;
     /**
-     * Authentication token (UUID). Only used during MQTT ingest. Will be ignored if provided as part of the Payload message.
+     * Authentication token (UUID). Only used during MQTT ingest. Will be ignored if provided as part of the parent Payload message.
      *
      * Generated from protobuf field <code>string token = 8 [(.google.api.field_behavior) = OUTPUT_ONLY];</code>
      */
@@ -71,7 +71,7 @@ class DataPoint extends \Google\Protobuf\Internal\Message
      *     @type \Google\Protobuf\Timestamp $ts
      *           Timestamp. If not present during MQTT ingest or API publish, the current time will be used.
      *     @type string $token
-     *           Authentication token (UUID). Only used during MQTT ingest. Will be ignored if provided as part of the Payload message.
+     *           Authentication token (UUID). Only used during MQTT ingest. Will be ignored if provided as part of the parent Payload message.
      *     @type string $trace_id
      *           Trace ID (UUID). Assigned by the platform, will be ignored if provided during MQTT ingest or API publish.
      * }
@@ -325,7 +325,7 @@ class DataPoint extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Authentication token (UUID). Only used during MQTT ingest. Will be ignored if provided as part of the Payload message.
+     * Authentication token (UUID). Only used during MQTT ingest. Will be ignored if provided as part of the parent Payload message.
      *
      * Generated from protobuf field <code>string token = 8 [(.google.api.field_behavior) = OUTPUT_ONLY];</code>
      * @return string
@@ -336,7 +336,7 @@ class DataPoint extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Authentication token (UUID). Only used during MQTT ingest. Will be ignored if provided as part of the Payload message.
+     * Authentication token (UUID). Only used during MQTT ingest. Will be ignored if provided as part of the parent Payload message.
      *
      * Generated from protobuf field <code>string token = 8 [(.google.api.field_behavior) = OUTPUT_ONLY];</code>
      * @param string $var

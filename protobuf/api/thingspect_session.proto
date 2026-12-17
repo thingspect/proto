@@ -93,7 +93,7 @@ message LoginResponse {
 
 // Key represents an API key as stored in the database. API keys are not tied to a specific user.
 message Key {
-  // Key ID (UUID).
+  // Key ID (key_...).
   string id = 1 [(google.api.field_behavior) = OUTPUT_ONLY];
 
   // Organization ID (UUID).
@@ -126,8 +126,8 @@ message CreateKeyResponse {
 
 // DeleteKeyRequest is sent to delete an API key.
 message DeleteKeyRequest {
-  // Key ID (UUID) to delete.
-  string id = 1 [(buf.validate.field).string.uuid = true, (google.api.field_behavior) = REQUIRED];
+  // Key ID (key_...) to delete.
+  string id = 1 [(buf.validate.field).string = {prefix: "key_", min_len: 20, max_len: 30}, (google.api.field_behavior) = REQUIRED];
 }
 
 // ListKeysRequest is sent to list API keys.

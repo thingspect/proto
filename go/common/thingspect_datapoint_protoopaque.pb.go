@@ -328,7 +328,7 @@ type DataPoint_builder struct {
 	// -- end of xxx_hidden_ValOneof
 	// Timestamp. If not present during MQTT ingest or API publish, the current time will be used.
 	Ts *timestamppb.Timestamp
-	// Authentication token (UUID). Only used during MQTT ingest. Will be ignored if provided as part of the Payload message.
+	// Authentication token (UUID). Only used during MQTT ingest. Will be ignored if provided as part of the parent Payload message.
 	Token string
 	// Trace ID (UUID). Assigned by the platform, will be ignored if provided during MQTT ingest or API publish.
 	TraceId string

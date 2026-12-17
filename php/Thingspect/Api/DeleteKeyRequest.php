@@ -17,7 +17,7 @@ use Google\Protobuf\RepeatedField;
 class DeleteKeyRequest extends \Google\Protobuf\Internal\Message
 {
     /**
-     * Key ID (UUID) to delete.
+     * Key ID (key_...) to delete.
      *
      * Generated from protobuf field <code>string id = 1 [(.google.api.field_behavior) = REQUIRED, (.buf.validate.field) = {</code>
      */
@@ -30,7 +30,7 @@ class DeleteKeyRequest extends \Google\Protobuf\Internal\Message
      *     Optional. Data for populating the Message object.
      *
      *     @type string $id
-     *           Key ID (UUID) to delete.
+     *           Key ID (key_...) to delete.
      * }
      */
     public function __construct($data = NULL) {
@@ -39,7 +39,7 @@ class DeleteKeyRequest extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Key ID (UUID) to delete.
+     * Key ID (key_...) to delete.
      *
      * Generated from protobuf field <code>string id = 1 [(.google.api.field_behavior) = REQUIRED, (.buf.validate.field) = {</code>
      * @return string
@@ -50,7 +50,7 @@ class DeleteKeyRequest extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Key ID (UUID) to delete.
+     * Key ID (key_...) to delete.
      *
      * Generated from protobuf field <code>string id = 1 [(.google.api.field_behavior) = REQUIRED, (.buf.validate.field) = {</code>
      * @param string $var
